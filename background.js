@@ -6,6 +6,8 @@ chrome.runtime.onInstalled.addListener(async () => {
   chrome.alarms.create('codex-manager-update-check', { periodInMinutes: 60 });
 });
 
+chrome.runtime.onUpdateAvailable.addListener(() => chrome.runtime.reload());
+
 chrome.runtime.onStartup.addListener(() => chrome.alarms.create('codex-manager-update-check', { periodInMinutes: 60 }));
 
 chrome.alarms.onAlarm.addListener(async alarm => {
