@@ -1,0 +1,1 @@
+# Codex Manager Chrome Extension\n\nManifest V3 Chrome side panel for Codex Manager 5.0.0.\n\nLoad this folder from chrome://extensions with Developer mode enabled, then set the dashboard origin and optional scoped API token in Options. Master and User Workspace access remain server-enforced. Chrome Web Store distribution is the automatic-update path for end users.\n

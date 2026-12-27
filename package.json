@@ -1,0 +1,11 @@
+{
+  "name": "codex-manager-chrome-extension",
+  "displayName": "Codex Manager Chrome Extension",
+  "version": "5.0.0",
+  "private": true,
+  "description": "Manifest V3 Chrome side panel for Codex Manager.",
+  "scripts": {
+    "validate": "node tools/validate.mjs",
+    "package": "node tools/package.mjs"
+  }
+}
