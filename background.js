@@ -1,5 +1,9 @@
 import { readOrigin } from './shared.js';
-async function configureSidebar() { await chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true }); }
+
+async function configureSidebar() {
+  await chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true });
+}
+
 chrome.runtime.onInstalled.addListener(() => { void configureSidebar().catch(console.error); });
 chrome.runtime.onStartup.addListener(() => { void configureSidebar().catch(console.error); });
 chrome.runtime.onMessageExternal.addListener((message, sender, respond) => {
